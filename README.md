@@ -4,9 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:8B0000,100:CC1B1B&height=200&section=header&text=Akshay%20Thakare&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20Developer%20%7C%20Problem%20Solver&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=CC1B1B&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+real+decisions+📊;Power+BI+%7C+Excel+%7C+SQL+%7C+Python+🔥;Building+dashboards+that+tell+stories+📈;Analytics+that+drives+business+forward+🚀" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=CC1B1B&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+real+decisions+%F0%9F%93%8A;Power+BI+%7C+Excel+%7C+SQL+%7C+Python+%F0%9F%94%A5;Building+dashboards+that+tell+stories+%F0%9F%93%88;Analytics+that+drives+business+forward+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
